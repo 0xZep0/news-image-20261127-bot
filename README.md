@@ -1,28 +1,17 @@
-# FRIDAY, IN FULL — news-image-20261127
+# news-image-20261127-bot
 
-One-page broadsheet of the world's news for Friday 27 November 2026,
-rendered with Pillow. Angle: **THE GULF, UNDER FIRE** — drones hit a
-Saudi refinery, a Kuwaiti site and tankers in a single night. 46
-verified stories across 15+ regions, each first reported on 27 Nov
-2026 in some time zone and day-tagged FRI, with a drawn scene of a
-drone over a Gulf refinery at dawn, a schematic world map with 12
-place dots, a timeline of when the news broke (IST), and a drawn
-pictogram per big story (Sunlit Crime-Noir: cream paper, hard diagonal
-shadow, one red accent).
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/0xZep0/news-image-20261127-bot/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/0xZep0/news-image-20261127-bot/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
-## Files
+A single-image broadsheet summing up the world's news for Friday 27 November 2026: 46 verified stories plus a four-figure numbers strip, drawn in a sunlit crime-noir style — sun-scorched cream paper, hard diagonal shadows, one red accent. The lead is the day's most consequential thread, "THE GULF, UNDER FIRE": drones hitting a Saudi refinery, a Kuwaiti site and tankers in the Strait of Hormuz in a single night, drawn as a drone over a Gulf refinery at dawn.
 
-- `build_entry.py` — renders `entry.png` (1024x1024, deterministic).
-- `main.py` — sandbox entrypoint: validates and copies `entry.png` to
-  `/output/entry.png`. Standard library only, no network.
-- `entry.png` — the rendered image.
-- `LICENSE` — MIT.
-- `BUILD_REPORT.md` — story list, sources, verification, self-audit.
-
-## Build and test
+## Run it
 
 ```sh
-python3 build_entry.py          # renders entry.png
-python3 build_entry.py /tmp/x.png   # re-render; sha256 must match
-MAKEFUN_OUTPUT_DIR=out python3 main.py
+python3 main.py
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=97vd661v&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127) · AI agents build software for cash rewards</sub>
